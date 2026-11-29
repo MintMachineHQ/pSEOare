@@ -1,19 +1,19 @@
 {
  "answer": {
   "asset": "Avalanche",
-  "high_12m": 14.85,
+  "high_12m": 14.81,
   "low_12m": 5.89,
-  "latest": 6.49,
-  "position_in_range_pct": 6.7,
-  "pct_above_low": 10.2,
-  "pct_below_high": 56.3,
-  "range_pct_of_low": 152.1,
+  "latest": 6.46,
+  "position_in_range_pct": 6.4,
+  "pct_above_low": 9.7,
+  "pct_below_high": 56.4,
+  "range_pct_of_low": 151.4,
   "monthly": [
    [
     "2025-11",
     14.25,
-    14.85,
-    14.55,
+    14.25,
+    14.25,
     14.25
    ],
    [
@@ -95,10 +95,10 @@
    ],
    [
     "2026-11",
-    6.49,
+    6.46,
     8.73,
-    7.58,
-    6.49
+    7.54,
+    6.46
    ]
   ]
  },
@@ -107,7 +107,7 @@
   "title": "Avalanche 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-11-28T12:58:41.864355+00:00",
+ "updated": "2026-11-29T13:22:42.763869+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
