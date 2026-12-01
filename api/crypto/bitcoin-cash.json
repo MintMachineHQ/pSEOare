@@ -3,17 +3,17 @@
   "asset": "Bitcoin-cash",
   "high_12m": 654.84,
   "low_12m": 190.35,
-  "latest": 208.21,
-  "position_in_range_pct": 3.8,
-  "pct_above_low": 9.4,
-  "pct_below_high": 68.2,
+  "latest": 211.77,
+  "position_in_range_pct": 4.6,
+  "pct_above_low": 11.3,
+  "pct_below_high": 67.7,
   "range_pct_of_low": 244.0,
   "monthly": [
    [
     "2025-12",
     522.78,
     624.66,
-    577.51,
+    578.7,
     594.83
    ],
    [
@@ -90,8 +90,15 @@
     "2026-11",
     194.41,
     285.2,
-    227.76,
-    208.21
+    228.41,
+    210.46
+   ],
+   [
+    "2026-12",
+    211.77,
+    212.75,
+    212.26,
+    211.77
    ]
   ]
  },
@@ -100,7 +107,7 @@
   "title": "Bitcoin-cash 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-11-30T15:26:00.732722+00:00",
+ "updated": "2026-12-01T22:37:05.251985+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }

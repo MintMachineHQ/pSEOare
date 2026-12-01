@@ -3,17 +3,17 @@
   "asset": "Aptos",
   "high_12m": 2.03,
   "low_12m": 0.36,
-  "latest": 0.37,
-  "position_in_range_pct": 0.6,
-  "pct_above_low": 2.8,
-  "pct_below_high": 81.8,
+  "latest": 0.38,
+  "position_in_range_pct": 1.2,
+  "pct_above_low": 5.6,
+  "pct_below_high": 81.3,
   "range_pct_of_low": 463.9,
   "monthly": [
    [
     "2025-12",
     1.45,
     2.03,
-    1.71,
+    1.7,
     1.72
    ],
    [
@@ -91,7 +91,14 @@
     0.36,
     0.64,
     0.49,
-    0.37
+    0.38
+   ],
+   [
+    "2026-12",
+    0.38,
+    0.39,
+    0.38,
+    0.38
    ]
   ]
  },
@@ -100,7 +107,7 @@
   "title": "Aptos 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-11-30T15:26:00.732722+00:00",
+ "updated": "2026-12-01T22:37:05.251985+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
