@@ -96,7 +96,7 @@
    [
     "2026-12",
     0.08,
-    0.1,
+    0.11,
     0.09,
     0.1
    ]
@@ -107,7 +107,7 @@
   "title": "Algorand 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-04T05:12:37.398689+00:00",
+ "updated": "2026-12-05T13:18:59.444568+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
