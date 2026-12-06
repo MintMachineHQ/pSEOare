@@ -2,19 +2,19 @@
  "answer": {
   "asset": "Bitcoin",
   "high_12m": 96898.76,
-  "low_12m": 41541.31,
-  "latest": 41541.31,
-  "position_in_range_pct": 0.0,
-  "pct_above_low": 0.0,
-  "pct_below_high": 57.1,
-  "range_pct_of_low": 133.3
+  "low_12m": 43042.39,
+  "latest": 46649.68,
+  "position_in_range_pct": 6.7,
+  "pct_above_low": 8.4,
+  "pct_below_high": 51.9,
+  "range_pct_of_low": 125.1
  },
  "source": {
   "url": "https://pseoare.pages.dev/bitcoin-price-by-month",
   "title": "Bitcoin 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-05T13:18:59.444568+00:00",
+ "updated": "2026-12-06T13:28:45.427831+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }

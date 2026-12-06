@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:18:59.444568+00:00",
- "count": 1980,
+ "updated": "2026-12-06T13:28:45.427831+00:00",
+ "count": 1981,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -15842,6 +15842,14 @@
    "date": "2027-02-16",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
+  },
+  {
+   "holiday": "New Year's Day in Spain (2023)",
+   "country": "Spain",
+   "local_name": "Lunes siguiente a A\u00f1o Nuevo",
+   "date": "2023-01-02",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-02"
   }
  ]
 }

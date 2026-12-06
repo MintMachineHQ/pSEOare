@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Spain",
-  "count": 35,
+  "count": 36,
   "holidays": [
    {
     "name": "New Year's Day in Spain (2016)",
@@ -180,6 +180,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-01"
    },
    {
+    "name": "New Year's Day in Spain (2023)",
+    "local_name": "Lunes siguiente a A\u00f1o Nuevo",
+    "date": "2023-01-02",
+    "weekday": "Monday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-02"
+   },
+   {
     "name": "Christmas Day in Spain (2023)",
     "local_name": "Navidad",
     "date": "2023-12-25",
@@ -290,7 +298,7 @@
   "title": "Public holidays for Spain",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-05T13:18:59.444568+00:00",
+ "updated": "2026-12-06T13:28:45.427831+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
