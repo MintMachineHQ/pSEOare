@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T13:28:45.427831+00:00",
- "count": 1981,
+ "updated": "2026-12-07T15:18:51.224748+00:00",
+ "count": 1982,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -14324,6 +14324,14 @@
    "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-01"
   },
   {
+   "holiday": "New Year's Day in Spain (2023)",
+   "country": "Spain",
+   "local_name": "Lunes siguiente a A\u00f1o Nuevo",
+   "date": "2023-01-02",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-02"
+  },
+  {
    "holiday": "New Year's Day in Spain (2024)",
    "country": "Spain",
    "local_name": "A\u00f1o Nuevo",
@@ -15844,12 +15852,12 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "New Year's Day in Spain (2023)",
-   "country": "Spain",
-   "local_name": "Lunes siguiente a A\u00f1o Nuevo",
-   "date": "2023-01-02",
+   "holiday": "Lunar New Year in South Korea (2016)",
+   "country": "South Korea",
+   "local_name": "\uc124\ub0a0",
+   "date": "2016-02-08",
    "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/new-year-s-day-spain-2023-01-02"
+   "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-08"
   }
  ]
 }

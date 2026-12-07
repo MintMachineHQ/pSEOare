@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "South Korea",
-  "count": 36,
+  "count": 37,
   "holidays": [
    {
     "name": "New Year's Day in South Korea (2016)",
@@ -18,6 +18,14 @@
     "weekday": "Saturday",
     "weekend": true,
     "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-06"
+   },
+   {
+    "name": "Lunar New Year in South Korea (2016)",
+    "local_name": "\uc124\ub0a0",
+    "date": "2016-02-08",
+    "weekday": "Monday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-08"
    },
    {
     "name": "Christmas Day in South Korea (2016)",
@@ -298,7 +306,7 @@
   "title": "Public holidays for South Korea",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-06T13:28:45.427831+00:00",
+ "updated": "2026-12-07T15:18:51.224748+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
