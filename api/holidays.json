@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T15:18:51.224748+00:00",
- "count": 1982,
+ "updated": "2026-12-08T15:29:28.989743+00:00",
+ "count": 1983,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -9124,6 +9124,14 @@
    "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-06"
   },
   {
+   "holiday": "Lunar New Year in South Korea (2016)",
+   "country": "South Korea",
+   "local_name": "\uc124\ub0a0",
+   "date": "2016-02-08",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-08"
+  },
+  {
    "holiday": "Lunar New Year in South Korea (2017)",
    "country": "South Korea",
    "local_name": "\uc124\ub0a0",
@@ -15852,12 +15860,12 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Lunar New Year in South Korea (2016)",
+   "holiday": "Christmas Day in South Korea (2027)",
    "country": "South Korea",
-   "local_name": "\uc124\ub0a0",
-   "date": "2016-02-08",
+   "local_name": "\ud06c\ub9ac\uc2a4\ub9c8\uc2a4",
+   "date": "2027-12-27",
    "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/lunar-new-year-south-korea-2016-02-08"
+   "page": "https://pseoare.pages.dev/christmas-day-south-korea-2027-12-27"
   }
  ]
 }
