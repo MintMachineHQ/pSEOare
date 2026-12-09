@@ -2,25 +2,18 @@
  "answer": {
   "asset": "Cardano",
   "high_12m": 0.47,
-  "low_12m": 0.14,
-  "latest": 0.14,
-  "position_in_range_pct": 0.0,
-  "pct_above_low": 0.0,
-  "pct_below_high": 70.2,
-  "range_pct_of_low": 235.7,
+  "low_12m": 0.12,
+  "latest": 0.13,
+  "position_in_range_pct": 2.9,
+  "pct_above_low": 8.3,
+  "pct_below_high": 72.3,
+  "range_pct_of_low": 291.7,
   "monthly": [
-   [
-    "2025-11",
-    0.42,
-    0.44,
-    0.43,
-    0.42
-   ],
    [
     "2025-12",
     0.34,
     0.47,
-    0.39,
+    0.38,
     0.35
    ],
    [
@@ -97,8 +90,15 @@
     "2026-11",
     0.14,
     0.2,
-    0.17,
+    0.16,
     0.14
+   ],
+   [
+    "2026-12",
+    0.12,
+    0.15,
+    0.13,
+    0.13
    ]
   ]
  },
@@ -107,7 +107,7 @@
   "title": "Cardano 12-month price range",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-08T15:29:28.989743+00:00",
+ "updated": "2026-12-09T17:54:48.201235+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }

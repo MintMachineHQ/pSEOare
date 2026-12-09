@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "South Korea",
-  "count": 38,
+  "count": 39,
   "holidays": [
    {
     "name": "New Year's Day in South Korea (2016)",
@@ -236,6 +236,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-south-korea-2025-01-01"
    },
    {
+    "name": "Temporary Public Holiday in South Korea (2025)",
+    "local_name": "\uc784\uc2dc\uacf5\ud734\uc77c",
+    "date": "2025-01-27",
+    "weekday": "Monday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/temporary-public-holiday-south-korea-2025-01-27"
+   },
+   {
     "name": "Lunar New Year in South Korea (2025)",
     "local_name": "\uc124\ub0a0",
     "date": "2025-01-28",
@@ -314,7 +322,7 @@
   "title": "Public holidays for South Korea",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-08T15:29:28.989743+00:00",
+ "updated": "2026-12-09T17:54:48.201235+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }

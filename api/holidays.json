@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:29:28.989743+00:00",
- "count": 1983,
+ "updated": "2026-12-09T17:54:48.201235+00:00",
+ "count": 1986,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -4994,6 +4994,14 @@
    "date": "2027-12-25",
    "weekday": "Saturday",
    "page": "https://pseoare.pages.dev/christmas-day-south-korea-2027-12-25"
+  },
+  {
+   "holiday": "Christmas Day in South Korea (2027)",
+   "country": "South Korea",
+   "local_name": "\ud06c\ub9ac\uc2a4\ub9c8\uc2a4",
+   "date": "2027-12-27",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/christmas-day-south-korea-2027-12-27"
   },
   {
    "holiday": "Christmas Day in Spain (2016)",
@@ -15860,12 +15868,28 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Christmas Day in South Korea (2027)",
-   "country": "South Korea",
-   "local_name": "\ud06c\ub9ac\uc2a4\ub9c8\uc2a4",
-   "date": "2027-12-27",
+   "holiday": "Christmas Day in Spain (2016)",
+   "country": "Spain",
+   "local_name": "Lunes siguiente a la Natividad del Se\u00f1or",
+   "date": "2016-12-26",
    "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/christmas-day-south-korea-2027-12-27"
+   "page": "https://pseoare.pages.dev/christmas-day-spain-2016-12-26"
+  },
+  {
+   "holiday": "Christmas Day in Spain (2022)",
+   "country": "Spain",
+   "local_name": "Navidad",
+   "date": "2022-12-25",
+   "weekday": "Sunday",
+   "page": "https://pseoare.pages.dev/christmas-day-spain-2022-12-25"
+  },
+  {
+   "holiday": "Temporary Public Holiday in South Korea (2025)",
+   "country": "South Korea",
+   "local_name": "\uc784\uc2dc\uacf5\ud734\uc77c",
+   "date": "2025-01-27",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/temporary-public-holiday-south-korea-2025-01-27"
   }
  ]
 }
