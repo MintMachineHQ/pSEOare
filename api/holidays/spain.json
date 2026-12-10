@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Spain",
-  "count": 38,
+  "count": 39,
   "holidays": [
    {
     "name": "New Year's Day in Spain (2016)",
@@ -42,6 +42,14 @@
     "weekday": "Sunday",
     "weekend": true,
     "page": "https://pseoare.pages.dev/new-year-s-day-spain-2017-01-01"
+   },
+   {
+    "name": "New Year's Day in Spain (2017)",
+    "local_name": "Lunes siguiente a A\u00f1o Nuevo",
+    "date": "2017-01-02",
+    "weekday": "Monday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/new-year-s-day-spain-2017-01-02"
    },
    {
     "name": "Epiphany in Spain (2017)",
@@ -314,7 +322,7 @@
   "title": "Public holidays for Spain",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-09T17:54:48.201235+00:00",
+ "updated": "2026-12-10T19:40:39.666461+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
