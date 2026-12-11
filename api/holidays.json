@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:40:39.666461+00:00",
+ "updated": "2026-12-11T20:50:55.279104+00:00",
  "count": 1987,
  "source": "https://pseoare.pages.dev",
  "results": [
@@ -14308,6 +14308,14 @@
    "page": "https://pseoare.pages.dev/new-year-s-day-spain-2017-01-01"
   },
   {
+   "holiday": "New Year's Day in Spain (2017)",
+   "country": "Spain",
+   "local_name": "Lunes siguiente a A\u00f1o Nuevo",
+   "date": "2017-01-02",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/new-year-s-day-spain-2017-01-02"
+  },
+  {
    "holiday": "New Year's Day in Spain (2018)",
    "country": "Spain",
    "local_name": "A\u00f1o Nuevo",
@@ -15890,14 +15898,6 @@
    "date": "2027-02-16",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
-  },
-  {
-   "holiday": "New Year's Day in Spain (2017)",
-   "country": "Spain",
-   "local_name": "Lunes siguiente a A\u00f1o Nuevo",
-   "date": "2017-01-02",
-   "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/new-year-s-day-spain-2017-01-02"
   }
  ]
 }
