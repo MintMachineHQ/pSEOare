@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:32:10.005735+00:00",
+ "updated": "2026-12-19T10:01:40.760119+00:00",
  "count": 24,
  "source": "https://pseoare.pages.dev",
  "note": "high/low/latest cover the trailing 12 months",
@@ -9,60 +9,60 @@
    "page": "https://pseoare.pages.dev/algorand-price-by-month",
    "high_12m": 0.14,
    "low_12m": 0.07,
-   "latest": 0.1,
+   "latest": 0.11,
    "range_pct_of_low": 100.0,
-   "pct_above_low": 42.9,
-   "pct_below_high": 28.6
+   "pct_above_low": 57.1,
+   "pct_below_high": 21.4
   },
   {
    "asset": "Aptos",
    "page": "https://pseoare.pages.dev/aptos-price-by-month",
    "high_12m": 1.98,
    "low_12m": 0.31,
-   "latest": 0.34,
+   "latest": 0.39,
    "range_pct_of_low": 538.7,
-   "pct_above_low": 9.7,
-   "pct_below_high": 82.8
+   "pct_above_low": 25.8,
+   "pct_below_high": 80.3
   },
   {
    "asset": "Arbitrum",
    "page": "https://pseoare.pages.dev/arbitrum-price-by-month",
    "high_12m": 0.23,
    "low_12m": 0.07,
-   "latest": 0.1,
+   "latest": 0.11,
    "range_pct_of_low": 228.6,
-   "pct_above_low": 42.9,
-   "pct_below_high": 56.5
+   "pct_above_low": 57.1,
+   "pct_below_high": 52.2
   },
   {
    "asset": "Avalanche",
    "page": "https://pseoare.pages.dev/avalanche-price-by-month",
    "high_12m": 14.79,
    "low_12m": 5.35,
-   "latest": 5.9,
+   "latest": 6.18,
    "range_pct_of_low": 176.4,
-   "pct_above_low": 10.3,
-   "pct_below_high": 60.1
+   "pct_above_low": 15.5,
+   "pct_below_high": 58.2
   },
   {
    "asset": "Bitcoin-cash",
    "page": "https://pseoare.pages.dev/bitcoin-cash-price-by-month",
    "high_12m": 654.84,
    "low_12m": 157.8,
-   "latest": 183.03,
+   "latest": 187.19,
    "range_pct_of_low": 315.0,
-   "pct_above_low": 16.0,
-   "pct_below_high": 72.0
+   "pct_above_low": 18.6,
+   "pct_below_high": 71.4
   },
   {
    "asset": "Bitcoin",
    "page": "https://pseoare.pages.dev/bitcoin-price-by-month",
    "high_12m": 96898.76,
    "low_12m": 43042.39,
-   "latest": 44250.95,
+   "latest": 46985.27,
    "range_pct_of_low": 125.1,
-   "pct_above_low": 2.8,
-   "pct_below_high": 54.3
+   "pct_above_low": 9.2,
+   "pct_below_high": 51.5
   },
   {
    "asset": "Cardano",

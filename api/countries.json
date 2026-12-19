@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:32:10.005735+00:00",
+ "updated": "2026-12-19T10:01:40.760119+00:00",
  "count": 200,
  "source": "https://pseoare.pages.dev",
  "note": "figures are World Bank indicators; country rows carry only the indicators present in the source release",
@@ -15,7 +15,7 @@
    "country": "Albania",
    "page": "https://pseoare.pages.dev/albania-country-data",
    "population": 2411658.0,
-   "gdp_per_capita": 9744.0,
+   "gdp_per_capita": 9741.0,
    "surface_area": 28750.0
   },
   {
@@ -56,7 +56,7 @@
    "country": "Argentina",
    "page": "https://pseoare.pages.dev/argentina-country-data",
    "population": 45538401.0,
-   "gdp_per_capita": 14376.0,
+   "gdp_per_capita": 14262.0,
    "surface_area": 2780400.0
   },
   {
@@ -77,14 +77,14 @@
    "country": "Australia",
    "page": "https://pseoare.pages.dev/australia-country-data",
    "population": 26659922.0,
-   "gdp_per_capita": 65217.0,
+   "gdp_per_capita": 65058.0,
    "surface_area": 7741220.0
   },
   {
    "country": "Austria",
    "page": "https://pseoare.pages.dev/austria-country-data",
    "population": 9131761.0,
-   "gdp_per_capita": 56825.0,
+   "gdp_per_capita": 56580.0,
    "surface_area": 83879.0
   },
   {
@@ -98,7 +98,7 @@
    "country": "Bahamas, The",
    "page": "https://pseoare.pages.dev/bahamas-the-country-data",
    "population": 399440.0,
-   "gdp_per_capita": 38521.0,
+   "gdp_per_capita": 38232.0,
    "surface_area": 13880.0
   },
   {
@@ -140,14 +140,14 @@
    "country": "Belize",
    "page": "https://pseoare.pages.dev/belize-country-data",
    "population": 411106.0,
-   "gdp_per_capita": 7420.0,
+   "gdp_per_capita": 7425.0,
    "surface_area": 22970.0
   },
   {
    "country": "Benin",
    "page": "https://pseoare.pages.dev/benin-country-data",
    "population": 14111034.0,
-   "gdp_per_capita": 1638.0,
+   "gdp_per_capita": 1394.0,
    "surface_area": 114760.0
   },
   {
@@ -209,7 +209,7 @@
    "country": "Bulgaria",
    "page": "https://pseoare.pages.dev/bulgaria-country-data",
    "population": 6446596.0,
-   "gdp_per_capita": 15951.0,
+   "gdp_per_capita": 15854.0,
    "surface_area": 111000.0
   },
   {
@@ -265,7 +265,7 @@
    "country": "Central African Republic",
    "page": "https://pseoare.pages.dev/central-african-republic-country-data",
    "population": 5152421.0,
-   "gdp_per_capita": 765.0,
+   "gdp_per_capita": 496.0,
    "surface_area": 622980.0
   },
   {
@@ -307,7 +307,7 @@
    "country": "Comoros",
    "page": "https://pseoare.pages.dev/comoros-country-data",
    "population": 850387.0,
-   "gdp_per_capita": 1704.0,
+   "gdp_per_capita": 1724.0,
    "surface_area": 1861.0
   },
   {
@@ -342,7 +342,7 @@
    "country": "Croatia",
    "page": "https://pseoare.pages.dev/croatia-country-data",
    "population": 3859686.0,
-   "gdp_per_capita": 22367.0,
+   "gdp_per_capita": 22183.0,
    "surface_area": 88073.0
   },
   {
@@ -362,7 +362,7 @@
    "country": "Cyprus",
    "page": "https://pseoare.pages.dev/cyprus-country-data",
    "population": 1344976.0,
-   "gdp_per_capita": 37420.0,
+   "gdp_per_capita": 36624.0,
    "surface_area": 9250.0
   },
   {
@@ -376,7 +376,7 @@
    "country": "Denmark",
    "page": "https://pseoare.pages.dev/denmark-country-data",
    "population": 5946952.0,
-   "gdp_per_capita": 67882.0,
+   "gdp_per_capita": 68044.0,
    "surface_area": 42920.0
   },
   {
@@ -438,14 +438,14 @@
    "country": "Estonia",
    "page": "https://pseoare.pages.dev/estonia-country-data",
    "population": 1370286.0,
-   "gdp_per_capita": 30110.0,
+   "gdp_per_capita": 30264.0,
    "surface_area": 45340.0
   },
   {
    "country": "Eswatini",
    "page": "https://pseoare.pages.dev/eswatini-country-data",
    "population": 1230506.0,
-   "gdp_per_capita": 3755.0,
+   "gdp_per_capita": 3756.0,
    "surface_area": 17360.0
   },
   {
@@ -458,29 +458,29 @@
   {
    "country": "Faroe Islands",
    "page": "https://pseoare.pages.dev/faroe-islands-country-data",
-   "population": 54394.0,
-   "gdp_per_capita": 72509.0,
+   "population": 54398.0,
+   "gdp_per_capita": 72487.0,
    "surface_area": 1396.0
   },
   {
    "country": "Fiji",
    "page": "https://pseoare.pages.dev/fiji-country-data",
    "population": 924145.0,
-   "gdp_per_capita": 5939.0,
+   "gdp_per_capita": 5926.0,
    "surface_area": 18270.0
   },
   {
    "country": "Finland",
    "page": "https://pseoare.pages.dev/finland-country-data",
    "population": 5583911.0,
-   "gdp_per_capita": 52812.0,
+   "gdp_per_capita": 52865.0,
    "surface_area": 338450.0
   },
   {
    "country": "France",
    "page": "https://pseoare.pages.dev/france-country-data",
-   "population": 68552653.0,
-   "gdp_per_capita": 44697.0,
+   "population": 68372286.0,
+   "gdp_per_capita": 44700.0,
    "surface_area": 549087.0
   },
   {
@@ -494,7 +494,7 @@
    "country": "Gabon",
    "page": "https://pseoare.pages.dev/gabon-country-data",
    "population": 2484789.0,
-   "gdp_per_capita": 8615.0,
+   "gdp_per_capita": 7803.0,
    "surface_area": 267670.0
   },
   {
@@ -507,15 +507,15 @@
   {
    "country": "Georgia",
    "page": "https://pseoare.pages.dev/georgia-country-data",
-   "population": 3868779.0,
-   "gdp_per_capita": 7955.0,
+   "population": 3715483.0,
+   "gdp_per_capita": 8284.0,
    "surface_area": 69700.0
   },
   {
    "country": "Germany",
    "page": "https://pseoare.pages.dev/germany-country-data",
    "population": 83287273.0,
-   "gdp_per_capita": 55239.0,
+   "gdp_per_capita": 54777.0,
    "surface_area": 357580.0
   },
   {
@@ -534,8 +534,8 @@
   {
    "country": "Greece",
    "page": "https://pseoare.pages.dev/greece-country-data",
-   "population": 10388816.0,
-   "gdp_per_capita": 23385.0,
+   "population": 10407351.0,
+   "gdp_per_capita": 23344.0,
    "surface_area": 131960.0
   },
   {
@@ -576,7 +576,7 @@
    "country": "Guinea",
    "page": "https://pseoare.pages.dev/guinea-country-data",
    "population": 14405468.0,
-   "gdp_per_capita": 2494.0,
+   "gdp_per_capita": 1555.0,
    "surface_area": 245860.0
   },
   {
@@ -618,14 +618,14 @@
    "country": "Iceland",
    "page": "https://pseoare.pages.dev/iceland-country-data",
    "population": 385663.0,
-   "gdp_per_capita": 82091.0,
+   "gdp_per_capita": 82201.0,
    "surface_area": 103000.0
   },
   {
    "country": "India",
    "page": "https://pseoare.pages.dev/india-country-data",
    "population": 1438069596.0,
-   "gdp_per_capita": 2442.0,
+   "gdp_per_capita": 2434.0,
    "surface_area": 3287260.0
   },
   {
@@ -646,14 +646,14 @@
    "country": "Iraq",
    "page": "https://pseoare.pages.dev/iraq-country-data",
    "population": 45074049.0,
-   "gdp_per_capita": 5440.0,
+   "gdp_per_capita": 5965.0,
    "surface_area": 435052.0
   },
   {
    "country": "Ireland",
    "page": "https://pseoare.pages.dev/ireland-country-data",
    "population": 5311538.0,
-   "gdp_per_capita": 106018.0,
+   "gdp_per_capita": 106819.0,
    "surface_area": 70280.0
   },
   {
@@ -674,7 +674,7 @@
    "country": "Italy",
    "page": "https://pseoare.pages.dev/italy-country-data",
    "population": 58984216.0,
-   "gdp_per_capita": 39262.0,
+   "gdp_per_capita": 39280.0,
    "surface_area": 302069.0
   },
   {
@@ -716,7 +716,7 @@
    "country": "Kiribati",
    "page": "https://pseoare.pages.dev/kiribati-country-data",
    "population": 132530.0,
-   "gdp_per_capita": 2181.0,
+   "gdp_per_capita": 2201.0,
    "surface_area": 810.0
   },
   {
@@ -729,7 +729,7 @@
    "country": "Korea, Rep.",
    "page": "https://pseoare.pages.dev/korea-rep-country-data",
    "population": 51712619.0,
-   "gdp_per_capita": 35658.0,
+   "gdp_per_capita": 35674.0,
    "surface_area": 100380.0
   },
   {
