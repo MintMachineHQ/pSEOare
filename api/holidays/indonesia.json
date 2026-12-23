@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Indonesia",
-  "count": 36,
+  "count": 39,
   "holidays": [
    {
     "name": "New Year's Day in Indonesia (2016)",
@@ -58,6 +58,14 @@
     "weekday": "Monday",
     "weekend": false,
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2018-01-01"
+   },
+   {
+    "name": "Chinese New Year in Indonesia (2018)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2018-02-16",
+    "weekday": "Friday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2018-02-16"
    },
    {
     "name": "Good Friday in Indonesia (2018)",
@@ -180,6 +188,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2023-01-01"
    },
    {
+    "name": "Chinese New Year in Indonesia (2023)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2023-01-22",
+    "weekday": "Sunday",
+    "weekend": true,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2023-01-22"
+   },
+   {
     "name": "Good Friday in Indonesia (2023)",
     "local_name": "Wafat Isa Almasih",
     "date": "2023-04-07",
@@ -276,6 +292,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2027-01-01"
    },
    {
+    "name": "Isra and Mi'raj in Indonesia (2027)",
+    "local_name": "Isra Mikraj Nabi Muhammad SAW",
+    "date": "2027-01-05",
+    "weekday": "Tuesday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2027-01-05"
+   },
+   {
     "name": "Good Friday in Indonesia (2027)",
     "local_name": "Wafat Isa Almasih",
     "date": "2027-03-26",
@@ -298,7 +322,7 @@
   "title": "Public holidays for Indonesia",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-22T11:35:12.466953+00:00",
+ "updated": "2026-12-23T11:28:23.637082+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
