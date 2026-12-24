@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:28:23.637082+00:00",
- "count": 1990,
+ "updated": "2026-12-24T11:28:00.465923+00:00",
+ "count": 1993,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -418,6 +418,22 @@
    "date": "2027-02-09",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/carnival-portugal-2027-02-09"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2018)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2018-02-16",
+   "weekday": "Friday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2018-02-16"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2023)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2023-01-22",
+   "weekday": "Sunday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2023-01-22"
   },
   {
    "holiday": "Chinese New Year in Philippines (2016)",
@@ -8668,6 +8684,14 @@
    "page": "https://pseoare.pages.dev/international-women-s-day-ukraine-2027-03-08"
   },
   {
+   "holiday": "Isra and Mi'raj in Indonesia (2027)",
+   "country": "Indonesia",
+   "local_name": "Isra Mikraj Nabi Muhammad SAW",
+   "date": "2027-01-05",
+   "weekday": "Tuesday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2027-01-05"
+  },
+  {
    "holiday": "Labour Day in China (2016)",
    "country": "China",
    "local_name": "\u52b3\u52a8\u8282",
@@ -15900,28 +15924,28 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2018)",
+   "holiday": "Chinese New Year in Indonesia (2020)",
    "country": "Indonesia",
    "local_name": "Tahun Baru Imlek",
-   "date": "2018-02-16",
-   "weekday": "Friday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2018-02-16"
+   "date": "2020-01-25",
+   "weekday": "Saturday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2020-01-25"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2023)",
-   "country": "Indonesia",
-   "local_name": "Tahun Baru Imlek",
-   "date": "2023-01-22",
-   "weekday": "Sunday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2023-01-22"
-  },
-  {
-   "holiday": "Isra and Mi'raj in Indonesia (2027)",
+   "holiday": "Isra and Mi'raj in Indonesia (2024)",
    "country": "Indonesia",
    "local_name": "Isra Mikraj Nabi Muhammad SAW",
-   "date": "2027-01-05",
-   "weekday": "Tuesday",
-   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2027-01-05"
+   "date": "2024-02-08",
+   "weekday": "Thursday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2024-02-08"
+  },
+  {
+   "holiday": "Isra and Mi'raj in Indonesia (2025)",
+   "country": "Indonesia",
+   "local_name": "Isra Mikraj Nabi Muhammad SAW",
+   "date": "2025-01-27",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2025-01-27"
   }
  ]
 }
