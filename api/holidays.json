@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:28:00.465923+00:00",
- "count": 1993,
+ "updated": "2026-12-25T11:30:54.117634+00:00",
+ "count": 1994,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -426,6 +426,14 @@
    "date": "2018-02-16",
    "weekday": "Friday",
    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2018-02-16"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2020)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2020-01-25",
+   "weekday": "Saturday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2020-01-25"
   },
   {
    "holiday": "Chinese New Year in Indonesia (2023)",
@@ -8684,6 +8692,22 @@
    "page": "https://pseoare.pages.dev/international-women-s-day-ukraine-2027-03-08"
   },
   {
+   "holiday": "Isra and Mi'raj in Indonesia (2024)",
+   "country": "Indonesia",
+   "local_name": "Isra Mikraj Nabi Muhammad SAW",
+   "date": "2024-02-08",
+   "weekday": "Thursday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2024-02-08"
+  },
+  {
+   "holiday": "Isra and Mi'raj in Indonesia (2025)",
+   "country": "Indonesia",
+   "local_name": "Isra Mikraj Nabi Muhammad SAW",
+   "date": "2025-01-27",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2025-01-27"
+  },
+  {
    "holiday": "Isra and Mi'raj in Indonesia (2027)",
    "country": "Indonesia",
    "local_name": "Isra Mikraj Nabi Muhammad SAW",
@@ -15924,28 +15948,12 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2020)",
-   "country": "Indonesia",
-   "local_name": "Tahun Baru Imlek",
-   "date": "2020-01-25",
-   "weekday": "Saturday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2020-01-25"
-  },
-  {
-   "holiday": "Isra and Mi'raj in Indonesia (2024)",
+   "holiday": "Isra and Mi'raj in Indonesia (2026)",
    "country": "Indonesia",
    "local_name": "Isra Mikraj Nabi Muhammad SAW",
-   "date": "2024-02-08",
-   "weekday": "Thursday",
-   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2024-02-08"
-  },
-  {
-   "holiday": "Isra and Mi'raj in Indonesia (2025)",
-   "country": "Indonesia",
-   "local_name": "Isra Mikraj Nabi Muhammad SAW",
-   "date": "2025-01-27",
-   "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2025-01-27"
+   "date": "2026-01-16",
+   "weekday": "Friday",
+   "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2026-01-16"
   }
  ]
 }

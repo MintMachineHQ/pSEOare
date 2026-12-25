@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Indonesia",
-  "count": 42,
+  "count": 43,
   "holidays": [
    {
     "name": "New Year's Day in Indonesia (2016)",
@@ -292,6 +292,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2026-01-01"
    },
    {
+    "name": "Isra and Mi'raj in Indonesia (2026)",
+    "local_name": "Isra Mikraj Nabi Muhammad SAW",
+    "date": "2026-01-16",
+    "weekday": "Friday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/isra-and-mi-raj-indonesia-2026-01-16"
+   },
+   {
     "name": "Good Friday in Indonesia (2026)",
     "local_name": "Wafat Isa Almasih",
     "date": "2026-04-03",
@@ -346,7 +354,7 @@
   "title": "Public holidays for Indonesia",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-24T11:28:00.465923+00:00",
+ "updated": "2026-12-25T11:30:54.117634+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
