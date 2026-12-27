@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T10:58:04.454514+00:00",
- "count": 1994,
+ "updated": "2026-12-27T11:09:11.782154+00:00",
+ "count": 1996,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -15954,6 +15954,22 @@
    "date": "2027-02-16",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2019)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2019-02-05",
+   "weekday": "Tuesday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2019-02-05"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2022)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2022-02-01",
+   "weekday": "Tuesday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2022-02-01"
   }
  ]
 }

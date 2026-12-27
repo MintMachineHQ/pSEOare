@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Indonesia",
-  "count": 43,
+  "count": 45,
   "holidays": [
    {
     "name": "New Year's Day in Indonesia (2016)",
@@ -92,6 +92,14 @@
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2019-01-01"
    },
    {
+    "name": "Chinese New Year in Indonesia (2019)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2019-02-05",
+    "weekday": "Tuesday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2019-02-05"
+   },
+   {
     "name": "Good Friday in Indonesia (2019)",
     "local_name": "Wafat Isa Almasih",
     "date": "2019-04-19",
@@ -170,6 +178,14 @@
     "weekday": "Saturday",
     "weekend": true,
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2022-01-01"
+   },
+   {
+    "name": "Chinese New Year in Indonesia (2022)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2022-02-01",
+    "weekday": "Tuesday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2022-02-01"
    },
    {
     "name": "Good Friday in Indonesia (2022)",
@@ -354,7 +370,7 @@
   "title": "Public holidays for Indonesia",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-26T10:58:04.454514+00:00",
+ "updated": "2026-12-27T11:09:11.782154+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }
