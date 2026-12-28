@@ -1,7 +1,7 @@
 {
  "answer": {
   "country": "Indonesia",
-  "count": 45,
+  "count": 47,
   "holidays": [
    {
     "name": "New Year's Day in Indonesia (2016)",
@@ -10,6 +10,14 @@
     "weekday": "Friday",
     "weekend": false,
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2016-01-01"
+   },
+   {
+    "name": "Chinese New Year in Indonesia (2016)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2016-02-08",
+    "weekday": "Monday",
+    "weekend": false,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2016-02-08"
    },
    {
     "name": "Good Friday in Indonesia (2016)",
@@ -34,6 +42,14 @@
     "weekday": "Sunday",
     "weekend": true,
     "page": "https://pseoare.pages.dev/new-year-s-day-indonesia-2017-01-01"
+   },
+   {
+    "name": "Chinese New Year in Indonesia (2017)",
+    "local_name": "Tahun Baru Imlek",
+    "date": "2017-01-28",
+    "weekday": "Saturday",
+    "weekend": true,
+    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2017-01-28"
    },
    {
     "name": "Good Friday in Indonesia (2017)",
@@ -370,7 +386,7 @@
   "title": "Public holidays for Indonesia",
   "site": "https://pseoare.pages.dev"
  },
- "updated": "2026-12-27T11:09:11.782154+00:00",
+ "updated": "2026-12-28T13:04:39.745264+00:00",
  "license": "CC-BY-4.0",
  "attribution": "Data by LongTail Data Atlas (https://pseoare.pages.dev)"
 }

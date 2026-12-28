@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T11:09:11.782154+00:00",
- "count": 1996,
+ "updated": "2026-12-28T13:04:39.745264+00:00",
+ "count": 1998,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -428,12 +428,28 @@
    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2018-02-16"
   },
   {
+   "holiday": "Chinese New Year in Indonesia (2019)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2019-02-05",
+   "weekday": "Tuesday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2019-02-05"
+  },
+  {
    "holiday": "Chinese New Year in Indonesia (2020)",
    "country": "Indonesia",
    "local_name": "Tahun Baru Imlek",
    "date": "2020-01-25",
    "weekday": "Saturday",
    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2020-01-25"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2022)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2022-02-01",
+   "weekday": "Tuesday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2022-02-01"
   },
   {
    "holiday": "Chinese New Year in Indonesia (2023)",
@@ -15956,20 +15972,20 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2019)",
+   "holiday": "Chinese New Year in Indonesia (2016)",
    "country": "Indonesia",
    "local_name": "Tahun Baru Imlek",
-   "date": "2019-02-05",
-   "weekday": "Tuesday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2019-02-05"
+   "date": "2016-02-08",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2016-02-08"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2022)",
+   "holiday": "Chinese New Year in Indonesia (2017)",
    "country": "Indonesia",
    "local_name": "Tahun Baru Imlek",
-   "date": "2022-02-01",
-   "weekday": "Tuesday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2022-02-01"
+   "date": "2017-01-28",
+   "weekday": "Saturday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2017-01-28"
   }
  ]
 }
