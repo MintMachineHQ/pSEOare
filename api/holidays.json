@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T13:04:39.745264+00:00",
- "count": 1998,
+ "updated": "2026-12-29T12:31:07.045860+00:00",
+ "count": 1999,
  "source": "https://pseoare.pages.dev",
  "results": [
   {
@@ -418,6 +418,22 @@
    "date": "2027-02-09",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/carnival-portugal-2027-02-09"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2016)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2016-02-08",
+   "weekday": "Monday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2016-02-08"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2017)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2017-01-28",
+   "weekday": "Saturday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2017-01-28"
   },
   {
    "holiday": "Chinese New Year in Indonesia (2018)",
@@ -15972,20 +15988,12 @@
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
   },
   {
-   "holiday": "Chinese New Year in Indonesia (2016)",
+   "holiday": "Chinese New Year in Indonesia (2021)",
    "country": "Indonesia",
    "local_name": "Tahun Baru Imlek",
-   "date": "2016-02-08",
-   "weekday": "Monday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2016-02-08"
-  },
-  {
-   "holiday": "Chinese New Year in Indonesia (2017)",
-   "country": "Indonesia",
-   "local_name": "Tahun Baru Imlek",
-   "date": "2017-01-28",
-   "weekday": "Saturday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2017-01-28"
+   "date": "2021-02-12",
+   "weekday": "Friday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2021-02-12"
   }
  ]
 }

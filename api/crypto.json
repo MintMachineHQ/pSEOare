@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:04:39.745264+00:00",
+ "updated": "2026-12-29T12:31:07.045860+00:00",
  "count": 24,
  "source": "https://pseoare.pages.dev",
  "note": "high/low/latest cover the trailing 12 months",
@@ -9,10 +9,10 @@
    "page": "https://pseoare.pages.dev/algorand-price-by-month",
    "high_12m": 0.14,
    "low_12m": 0.07,
-   "latest": 0.1,
+   "latest": 0.11,
    "range_pct_of_low": 100.0,
-   "pct_above_low": 42.9,
-   "pct_below_high": 28.6
+   "pct_above_low": 57.1,
+   "pct_below_high": 21.4
   },
   {
    "asset": "Aptos",
@@ -39,30 +39,30 @@
    "page": "https://pseoare.pages.dev/avalanche-price-by-month",
    "high_12m": 14.79,
    "low_12m": 5.35,
-   "latest": 5.56,
+   "latest": 5.6,
    "range_pct_of_low": 176.4,
-   "pct_above_low": 3.9,
-   "pct_below_high": 62.4
+   "pct_above_low": 4.7,
+   "pct_below_high": 62.1
   },
   {
    "asset": "Bitcoin-cash",
    "page": "https://pseoare.pages.dev/bitcoin-cash-price-by-month",
    "high_12m": 654.84,
    "low_12m": 157.8,
-   "latest": 186.39,
+   "latest": 180.73,
    "range_pct_of_low": 315.0,
-   "pct_above_low": 18.1,
-   "pct_below_high": 71.5
+   "pct_above_low": 14.5,
+   "pct_below_high": 72.4
   },
   {
    "asset": "Bitcoin",
    "page": "https://pseoare.pages.dev/bitcoin-price-by-month",
    "high_12m": 96898.76,
    "low_12m": 43042.39,
-   "latest": 48303.62,
+   "latest": 48376.9,
    "range_pct_of_low": 125.1,
-   "pct_above_low": 12.2,
-   "pct_below_high": 50.2
+   "pct_above_low": 12.4,
+   "pct_below_high": 50.1
   },
   {
    "asset": "Cardano",
