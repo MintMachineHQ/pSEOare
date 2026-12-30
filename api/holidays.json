@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:31:07.045860+00:00",
+ "updated": "2026-12-30T11:52:18.366224+00:00",
  "count": 1999,
  "source": "https://pseoare.pages.dev",
  "results": [
@@ -458,6 +458,14 @@
    "date": "2020-01-25",
    "weekday": "Saturday",
    "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2020-01-25"
+  },
+  {
+   "holiday": "Chinese New Year in Indonesia (2021)",
+   "country": "Indonesia",
+   "local_name": "Tahun Baru Imlek",
+   "date": "2021-02-12",
+   "weekday": "Friday",
+   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2021-02-12"
   },
   {
    "holiday": "Chinese New Year in Indonesia (2022)",
@@ -15986,14 +15994,6 @@
    "date": "2027-02-16",
    "weekday": "Tuesday",
    "page": "https://pseoare.pages.dev/the-day-of-restoration-of-the-state-of-lithuania-lithuania-2027-02-16"
-  },
-  {
-   "holiday": "Chinese New Year in Indonesia (2021)",
-   "country": "Indonesia",
-   "local_name": "Tahun Baru Imlek",
-   "date": "2021-02-12",
-   "weekday": "Friday",
-   "page": "https://pseoare.pages.dev/chinese-new-year-indonesia-2021-02-12"
   }
  ]
 }
